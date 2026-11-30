@@ -1,5 +1,5 @@
-import alces_job from './alces_job/projects.metadata';
 import alces_forge from './alces_forge/projects.metadata';
+import alces_job from './alces_job/projects.metadata';
 import carbon_leaderboard from './carbon_leaderboard/projects.metadata';
 import cluster_3D_visualisation from './cluster_3D_visualisation/projects.metadata';
 import cve_monitoring from './cve_monitoring/projects.metadata';
@@ -23,8 +23,8 @@ import taac from './taac/projects.metadata';
 import vem2 from './vem2/projects.metadata';
 
 const ProjectMetadata = {
-   alces_job,
    alces_forge,
+   alces_job,
    carbon_leaderboard,
    cluster_3D_visualisation,
    cve_monitoring,
