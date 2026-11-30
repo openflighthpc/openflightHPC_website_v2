@@ -19,6 +19,7 @@ import openflight_labs_markdown_renderer from './openflight_labs_markdown_render
 import SACCT_reporter_and_SACCT_API from './SACCT_reporter_and_SACCT_API/projects.metadata';
 import taac from './taac/projects.metadata';
 import vem2 from './vem2/projects.metadata';
+import hackathon_14 from './hackathon_14/projects.metadata';
 
 const ProjectMetadata = {
    alces_job,
@@ -35,6 +36,7 @@ const ProjectMetadata = {
    hackathon_9,
    hackathon_10,
    hackathon_13,
+   hackathon_14,
    hpc_design_concepts,
    hpc_end_user_basics,
    job_cost_calculator,
