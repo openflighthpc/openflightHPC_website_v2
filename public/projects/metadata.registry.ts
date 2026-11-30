@@ -13,6 +13,7 @@ import hackathon_8 from './hackathon_8/projects.metadata';
 import hackathon_9 from './hackathon_9/projects.metadata';
 import hackathon_10 from './hackathon_10/projects.metadata';
 import hackathon_13 from './hackathon_13/projects.metadata';
+import hackathon_14 from './hackathon_14/projects.metadata';
 import hpc_design_concepts from './hpc_design_concepts/projects.metadata';
 import hpc_end_user_basics from './hpc_end_user_basics/projects.metadata';
 import job_cost_calculator from './job_cost_calculator/projects.metadata';
@@ -37,6 +38,7 @@ const ProjectMetadata = {
    hackathon_9,
    hackathon_10,
    hackathon_13,
+   hackathon_14,
    hpc_design_concepts,
    hpc_end_user_basics,
    job_cost_calculator,
