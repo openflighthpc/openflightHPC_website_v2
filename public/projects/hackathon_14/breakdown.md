@@ -72,4 +72,4 @@ Contributing to the Lustre documentation showed how valuable a trusted test envi
 
 ## Links
 
-[github](https://github.com/openflighthpc/Hackathon-14/tree/main)
+[github](https://github.com/openflighthpc/Hackathon-14)
