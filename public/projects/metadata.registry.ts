@@ -12,6 +12,7 @@ import hackathon_8 from './hackathon_8/projects.metadata';
 import hackathon_9 from './hackathon_9/projects.metadata';
 import hackathon_10 from './hackathon_10/projects.metadata';
 import hackathon_13 from './hackathon_13/projects.metadata';
+import hackathon_14 from './hackathon_14/projects.metadata';
 import hpc_design_concepts from './hpc_design_concepts/projects.metadata';
 import hpc_end_user_basics from './hpc_end_user_basics/projects.metadata';
 import job_cost_calculator from './job_cost_calculator/projects.metadata';
@@ -19,7 +20,6 @@ import openflight_labs_markdown_renderer from './openflight_labs_markdown_render
 import SACCT_reporter_and_SACCT_API from './SACCT_reporter_and_SACCT_API/projects.metadata';
 import taac from './taac/projects.metadata';
 import vem2 from './vem2/projects.metadata';
-import hackathon_14 from './hackathon_14/projects.metadata';
 
 const ProjectMetadata = {
    alces_job,
