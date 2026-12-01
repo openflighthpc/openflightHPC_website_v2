@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { IoReorderTwoOutline } from 'react-icons/io5';
 
 const navigationLinks = [
@@ -80,32 +81,34 @@ function MobileNavigation({ isActive }: Readonly<{ isActive: (href: string) => b
             <IoReorderTwoOutline aria-hidden="true" size={32} />
          </button>
 
-         {menuOpen && (
-            <nav
-               aria-label="Mobile navigation"
-               className="fixed inset-0 z-50 flex flex-col items-center justify-center overflow-y-auto overscroll-contain gap-6 bg-black text-4xl font-bold tracking-widest md:hidden"
-            >
-               <button
-                  type="button"
-                  aria-label="Close menu"
-                  className="absolute right-10 top-10 cursor-pointer transition hover:text-green-400"
-                  onClick={() => setMenuOpen(false)}
+         {menuOpen &&
+            createPortal(
+               <nav
+                  aria-label="Mobile navigation"
+                  className="fixed inset-0 z-90 flex flex-col items-center justify-center overflow-y-auto overscroll-contain gap-6 bg-black/80 text-4xl font-bold tracking-widest backdrop-blur-xs md:hidden"
                >
-                  <X aria-hidden="true" size={38} />
-               </button>
-               {mobileLinks.map((link) => (
-                  <Link
-                     key={link.href}
-                     href={link.href}
-                     aria-current={isActive(link.href) ? 'page' : undefined}
-                     className={`transition hover:text-green-400/70 ${isActive(link.href) ? 'text-green-400' : ''}`}
+                  <button
+                     type="button"
+                     aria-label="Close menu"
+                     className="absolute right-10 top-10 cursor-pointer transition hover:text-green-400"
                      onClick={() => setMenuOpen(false)}
                   >
-                     {link.label}
-                  </Link>
-               ))}
-            </nav>
-         )}
+                     <X aria-hidden="true" size={38} />
+                  </button>
+                  {mobileLinks.map((link) => (
+                     <Link
+                        key={link.href}
+                        href={link.href}
+                        aria-current={isActive(link.href) ? 'page' : undefined}
+                        className={`transition hover:text-green-400/70 ${isActive(link.href) ? 'text-green-400' : ''}`}
+                        onClick={() => setMenuOpen(false)}
+                     >
+                        {link.label}
+                     </Link>
+                  ))}
+               </nav>,
+               document.body
+            )}
       </>
    );
 }
