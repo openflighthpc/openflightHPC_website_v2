@@ -20,6 +20,7 @@ import job_cost_calculator from './job_cost_calculator/projects.metadata';
 import openflight_labs_markdown_renderer from './openflight_labs_markdown_renderer/projects.metadata';
 import SACCT_reporter_and_SACCT_API from './SACCT_reporter_and_SACCT_API/projects.metadata';
 import taac from './taac/projects.metadata';
+import usage_dashboard from './usage_dashboard/projects.metadata';
 import vem2 from './vem2/projects.metadata';
 
 const ProjectMetadata = {
@@ -45,6 +46,7 @@ const ProjectMetadata = {
    openflight_labs_markdown_renderer,
    SACCT_reporter_and_SACCT_API,
    taac,
+   usage_dashboard,
    vem2
 };
 
