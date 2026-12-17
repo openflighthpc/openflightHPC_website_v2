@@ -2,7 +2,8 @@ import { defineProjectMetadata } from '@/lib/metadata-handler';
 
 export default defineProjectMetadata({
    colour: '#1d4ed8',
-   description: 'A usage dashboard plugin for the Alces Forge framework: live views, predictions, events and environment reports',
+   description:
+      'A usage dashboard plugin for the Alces Forge framework: live views, predictions, events and environment reports',
    featured: false,
    languages: ['typescript'],
    name: 'Usage Dashboard',
