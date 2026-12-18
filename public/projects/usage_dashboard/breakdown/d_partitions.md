@@ -4,6 +4,10 @@
 
 ![Active jobs](./extras/partitions-active.webp)
 
+### Predicted
+
+![Active jobs — predicted](./extras/partitions-active-predicted.webp)
+
 ## Job shapes
 
 ![Job shapes](./extras/partitions-shapes.webp)
